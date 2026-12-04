@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>活动页模板 · Activity Page Template</title>
+<!--
+  活动页 / 上屏指令页模板（16:9 一页一个活动）
+  用法：复制本文件 → 替换 {{占位符}} → 浏览器全屏演示，或交给 PPT 生成流程转 .pptx
+  硬规则：讲师专用信息（答案、追问、控场预案）不得出现在本页，只放学员需要看的 4 要素。
+-->
+<style>
+  :root{
+    --bg:#FFFFFF; --ink:#16212E; --sub:#5C6B7A; --line:#DCE4EC;
+    --accent:#12507A; --accent-soft:#EDF4F9; --warn:#B3541E;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    background:#EEF2F6; color:var(--ink);
+    display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .slide{
+    width:min(1280px,100%); aspect-ratio:16/9; background:var(--bg);
+    border:1px solid var(--line); border-radius:6px; overflow:hidden;
+    display:flex; flex-direction:column; padding:52px 64px;
+    box-shadow:0 6px 28px rgba(18,44,70,.10);
+  }
+
+  /* 顶部：模块标签 + 形式标签 */
+  .top{display:flex; justify-content:space-between; align-items:center; padding-bottom:18px; border-bottom:2px solid var(--accent)}
+  .tag{font-size:15px; letter-spacing:.06em; color:var(--sub)}
+  .tag b{color:var(--accent); font-weight:700}
+  .chip{
+    font-size:14px; padding:5px 14px; border-radius:999px;
+    background:var(--accent-soft); color:var(--accent); font-weight:700; letter-spacing:.04em;
+  }
+
+  /* 主体：任务指令 + 计时 */
+  .main{flex:1; display:grid; grid-template-columns:1fr 320px; gap:48px; align-items:center; padding:36px 0}
+  .task-label{font-size:15px; color:var(--sub); letter-spacing:.14em; margin-bottom:14px}
+  .task{font-size:46px; font-weight:800; line-height:1.32; letter-spacing:-.01em}
+  .task em{font-style:normal; color:var(--accent); border-bottom:4px solid var(--accent-soft)}
+  .task-sub{margin-top:20px; font-size:20px; color:var(--sub); line-height:1.6}
+
+  /* 计时卡：最大字号，视觉焦点 */
+  .timer{
+    background:var(--accent); color:#fff; border-radius:6px;
+    padding:28px 24px; text-align:center;
+  }
+  .timer .num{font-size:96px; font-weight:800; line-height:1; letter-spacing:-.03em}
+  .timer .unit{font-size:24px; font-weight:600; margin-left:6px}
+  .timer .meta{margin-top:18px; padding-top:16px; border-top:1px solid rgba(255,255,255,.32); font-size:17px; line-height:1.7}
+
+  /* 底部：产出要求 + 规则（≤3条） */
+  .bottom{display:grid; grid-template-columns:1.15fr 1fr; gap:36px; padding-top:22px; border-top:1px solid var(--line)}
+  .block-title{font-size:14px; letter-spacing:.14em; color:var(--accent); font-weight:700; margin-bottom:10px}
+  .output{font-size:19px; line-height:1.65}
+  .output strong{color:var(--warn)}
+  .rules{list-style:none; font-size:18px; line-height:1.75}
+  .rules li{padding-left:26px; position:relative}
+  .rules li::before{content:"›"; position:absolute; left:8px; color:var(--accent); font-weight:800}
+
+  @media (max-width:900px){
+    .main{grid-template-columns:1fr; gap:26px}
+    .task{font-size:34px} .timer .num{font-size:64px}
+    .bottom{grid-template-columns:1fr}
+  }
+  @media print{ body{background:#fff;padding:0} .slide{box-shadow:none;border:none} }
+</style>
+</head>
+<body>
+<div class="slide">
+
+  <div class="top">
+    <div class="tag">模块 <b>{{M2}}</b> · {{模块名}}</div>
+    <div class="chip">{{D2 两难困境决策}}</div>
+  </div>
+
+  <div class="main">
+    <div>
+      <div class="task-label">现在要做的事</div>
+      <div class="task">
+        {{小组内先用 3 分钟各自选边，<em>不许讨论</em>；然后亮牌，看分布。}}
+      </div>
+      <div class="task-sub">{{少数派先陈述理由，再一起找"第三条路"。}}</div>
+    </div>
+
+    <div class="timer">
+      <div><span class="num">{{12}}</span><span class="unit">min</span></div>
+      <div class="meta">
+        {{4–6}} 人一组<br>
+        共 {{6}} 组
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div>
+      <div class="block-title">产出要求</div>
+      <div class="output">
+        每组交 <strong>{{1 张决策表}}</strong>，含：选择 + <strong>依据</strong> + 预期代价。<br>
+        交给 {{助教}}，全班交叉质询。
+      </div>
+    </div>
+    <div>
+      <div class="block-title">规则要点</div>
+      <ul class="rules">
+        <li>{{先独立写，再开口讨论}}</li>
+        <li>{{必须写依据，只写结论不算}}</li>
+        <li>{{时间到即停，未完成也交}}</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

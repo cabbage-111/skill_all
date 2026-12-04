@@ -1,0 +1,4 @@
+interface:
+  display_name: "课程架构设计"
+  short_description: "设计课程主线、模块目标、分层授课要点与时间安排，交付可备课、可展开的内容大纲"
+  default_prompt: "请使用 $course-architecture-design，根据学习目标与课程资料，按模块和内容主题制作分层、具体的讲师内容大纲，并附内容开发所需资料。"

@@ -1,0 +1,24 @@
+{
+  "out": "/tmp/org_test.png",
+  "root": "曜行新能源汽车集团",
+  "children": [
+    {"name": "生产集群"},
+    {"name": "研发集群"},
+    {"name": "销售集群", "style": "solid", "children": [
+      {"name": "销售事业部", "children": [
+        {"name": "全国销售管理部"},
+        {"name": "区域销售管理部", "children": [{"name": "华东一区", "children": [{"name": "上海星河中心店"}]}]},
+        {"name": "门店运营支持部"},
+        {"name": "销售培训与能力发展部"},
+        {"name": "用户运营与活动支持组"},
+        {"name": "大客户与渠道合作部"}
+      ]},
+      {"name": "补能事业部"}
+    ]},
+    {"name": "职能集群", "style": "gray", "children": [
+      {"name": "人力资源部", "style": "gray", "children": [
+        {"name": "HRBP团队", "style": "gray", "children": [{"name": "华东一区销售HRBP", "style": "gray"}]}
+      ]}
+    ]}
+  ]
+}

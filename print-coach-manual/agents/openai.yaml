@@ -1,0 +1,4 @@
+interface:
+  display_name: "Print Coach Manual"
+  short_description: "Format Coach and learner manual DOCX files into print-ready NIO Academy A4 documents."
+  default_prompt: "Format this Word document as a print-ready NIO Academy manual: remove watermarks, expose embedded tables, add header/footer, normalize Blue Sky Noto typography, fix organization charts, clean table artifacts, and paginate by task units."

@@ -1,0 +1,24 @@
+{
+  "course": {
+    "title": "区域负责人领导力工作坊（2h）",
+    "course_type": "leadership",
+    "total_minutes": 120,
+    "buffer_minutes": 0
+  },
+  "blocks": [
+    { "id": "M1", "title": "开场：一个真实的区域困境", "minutes": 10,
+      "formats": "E6(5)+H1(5)", "objective_level": "态度", "output": "现场投票分布" },
+    { "id": "M2", "title": "今天要解决什么", "minutes": 5,
+      "formats": ["A1"], "objective_level": "L2", "output": "个人学习期待卡" },
+    { "id": "M3", "title": "从管结果到管路径", "minutes": 20,
+      "formats": [{"id": "A1", "minutes": 12}, {"id": "C1", "minutes": 8}],
+      "objective_level": "理解", "output": "各组一句话结论" },
+    { "id": "R1", "title": "休息", "minutes": 10, "type": "break", "output": "-" },
+    { "id": "M4", "title": "路径选择的三个判断点", "minutes": 30,
+      "formats": ["D2"], "objective_level": "L5", "output": "决策表 + 第三条路" },
+    { "id": "M5", "title": "下属辅导对话实战", "minutes": 35,
+      "formats": "E1(25)+F4(10)", "objective_level": "L3", "output": "演练反馈表" },
+    { "id": "M6", "title": "收束：带走什么", "minutes": 10,
+      "formats": ["G5"], "objective_level": "L6", "output": "个人行动计划" }
+  ]
+}
